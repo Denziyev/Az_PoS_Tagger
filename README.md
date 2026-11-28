@@ -1,6 +1,6 @@
 # Az_PoS_Tagger
 
-Part-of-speech tagging for **North Azerbaijani**, an agglutinative, low-resource Turkic language.
+Part-of-speech tagging for **Azerbaijani**, an agglutinative, low-resource Turkic language.
 The repository contains a POS-annotated corpus, HMM, CRF and hybrid taggers, experiments with learning
 from unlabelled text, and the scripts that produce every number in the accompanying paper.
 
