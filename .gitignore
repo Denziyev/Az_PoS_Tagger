@@ -1,1 +1,7 @@
-.vscode
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+venv/
+.venv/
+results/log_*.txt

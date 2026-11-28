@@ -1,0 +1,458 @@
+{
+  "CRF": {
+    "per_tag": {
+      "Isim": {
+        "precision": 0.9026319201348373,
+        "recall": 0.9404295555855734,
+        "f1": 0.9211431595660228,
+        "support": 7403
+      },
+      "Fel": {
+        "precision": 0.9235064209938582,
+        "recall": 0.9339356295878035,
+        "f1": 0.9286917462099944,
+        "support": 3542
+      },
+      "Durğu_işarəsi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3266
+      },
+      "Say": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9060092449922958,
+        "f1": 0.9296442687747035,
+        "support": 649
+      },
+      "Əvəzlik": {
+        "precision": 0.9244851258581236,
+        "recall": 0.9450292397660819,
+        "f1": 0.9346443030653557,
+        "support": 1710
+      },
+      "Zərf": {
+        "precision": 0.7776381909547738,
+        "recall": 0.6908482142857143,
+        "f1": 0.7316784869976358,
+        "support": 896
+      },
+      "Hissəcik": {
+        "precision": 1.0,
+        "recall": 0.9926470588235294,
+        "f1": 0.996309963099631,
+        "support": 136
+      },
+      "Qoşma": {
+        "precision": 0.8096885813148789,
+        "recall": 0.7672131147540984,
+        "f1": 0.787878787878788,
+        "support": 305
+      },
+      "Bağlayıcı": {
+        "precision": 0.8661887694145759,
+        "recall": 0.896168108776267,
+        "f1": 0.8809234507897935,
+        "support": 809
+      },
+      "Nida": {
+        "precision": 0.9629629629629629,
+        "recall": 0.7428571428571429,
+        "f1": 0.8387096774193549,
+        "support": 35
+      },
+      "Sifət": {
+        "precision": 0.7831558567279767,
+        "recall": 0.6636587366694011,
+        "f1": 0.7184724689165187,
+        "support": 1219
+      },
+      "Ədat": {
+        "precision": 0.7231638418079096,
+        "recall": 0.6124401913875598,
+        "f1": 0.6632124352331605,
+        "support": 418
+      },
+      "Modal": {
+        "precision": 0.8571428571428571,
+        "recall": 0.72,
+        "f1": 0.782608695652174,
+        "support": 50
+      }
+    },
+    "top_confusions": [
+      {
+        "gold": "Sifət",
+        "pred": "Isim",
+        "count": 294,
+        "examples": [
+          "Həramibaşı da [yuxarı] başda bir taxt",
+          "- işrəti mənə [haram] elədin ? Qız",
+          "Kürd yenə getmişdi [nişanlısının] yanına söhbətə ,",
+          "gördü qız çox [bikefdi] .",
+          "çox qocalmışam , [xəcalətliyəm] , bağışla ."
+        ]
+      },
+      {
+        "gold": "Fel",
+        "pred": "Isim",
+        "count": 181,
+        "examples": [
+          "- aləmindi , [buyurun] yerinə yetirim .",
+          ", arzundu , [buyura] bilərsən .",
+          "Bir gecə [soyunub] yatmışdım , gecəyarısına",
+          "zaddan yeyək , [dincələk] , ondan sonra",
+          ", ondan sonra [düşək] yola ."
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Fel",
+        "count": 173,
+        "examples": [
+          ", qibleyi - [aləmindi] , buyurun yerinə",
+          "geydim , qalxanımı [qoluma] keçirdim , çıxdım",
+          ", gərək bununla [gedəm] , görəm bu",
+          "su içməmiş çıxıb [getdi] .",
+          "[Çaparlar] Nqi - mbabanı"
+        ]
+      },
+      {
+        "gold": "Zərf",
+        "pred": "Isim",
+        "count": 152,
+        "examples": [
+          ", çəkilib bir [yanda] gizləndilər .",
+          "niyə bu gecə [gec] gəldin ? Eyş",
+          "elədin ? Qız [yalvara] - yalvara dedi",
+          ": Sevgilim , [düzün] de görüm ,",
+          "Ona görə [yumşaqlıqla] qalxıb Hüseyn Kürdün"
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Sifət",
+        "count": 129,
+        "examples": [
+          "[Qarışqa] şıllaq atdı ,",
+          "öpüb dedi : [Sevgilim] , düzün de",
+          "verib gördü kəmənd [möhkəm] bənd olub .",
+          "Amma qalaçanın [ortasında] bir günbəz var",
+          "mən Hələb padşahının [qızıyam] , adıma da"
+        ]
+      },
+      {
+        "gold": "Ədat",
+        "pred": "Bağlayıcı",
+        "count": 90,
+        "examples": [
+          "darıxma , ürəyini [də] sıxma , Allah",
+          "tədbir , nə [də] ağıl var .",
+          "bir nərə səsi [də] gəldi .",
+          "Mən [də] sənin dalınca gəlirəm",
+          "Nqi - mbabanı [da] yığıncaqa dəvət etdilər"
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Zərf",
+        "count": 68,
+        "examples": [
+          "Çəkilib pəncərənin [qabağında] bir küncdə durdular",
+          "aləmindi , buyurun [yerinə] yetirim .",
+          "əlindən tutub öz [yanında] əyləşdirdi .",
+          "göz üstə , [yerinə] yetirərəm .",
+          "bir köynəknən mənim [qabağıma] çıxdılar ."
+        ]
+      },
+      {
+        "gold": "Zərf",
+        "pred": "Sifət",
+        "count": 54,
+        "examples": [
+          "yatmışdım , gecəyarısına [yaxın] birdən darvaza bərk",
+          "Qara , mən [sabah] böyük bir düşmənlə",
+          "- İşin qulpundan [möhkəm] yapış .",
+          "onun ipini kola [sıx] bağla .",
+          "sektorlarda tətbiq edilən [məhdudlaşdırıcı] qərarların məsuliyyətini daha"
+        ]
+      },
+      {
+        "gold": "Sifət",
+        "pred": "Zərf",
+        "count": 52,
+        "examples": [
+          "ikinci nərə ondan [qüvvəli] gəldi .",
+          "nəyim yoxdur ! [Az] sonra şir Engbeme",
+          "Sonra öskürüb , [qürurla] dedi : -",
+          ", tonqalın ortasında [yavaş] - yavaş yanmağa",
+          "ortasında yavaş - [yavaş] yanmağa başladı ."
+        ]
+      },
+      {
+        "gold": "Bağlayıcı",
+        "pred": "Ədat",
+        "count": 45,
+        "examples": [
+          "Ona [görə] də səni öldürmədim",
+          "[Məbada] mənim dalımca gələsən",
+          "Gerçəkdən [də] məktəbi tərk etmək",
+          "Qan davaları [da] bir evdən uzaqlaşıb",
+          "Bu səbəbdən [də] tələbə Əli xan"
+        ]
+      },
+      {
+        "gold": "Sifət",
+        "pred": "Fel",
+        "count": 43,
+        "examples": [
+          "görüm , niyə [bikefsən] ? Qız əvvəlcə",
+          "cavan , mən [hazıram] , buyur ,",
+          "adasının arxa tərəfində [üzən] bir gəmi görünürdü",
+          "yanına gedənlərin sayı [olduqca] az idi .",
+          "İmam Cəfərin təriqətinə [mənsub] bir insan kimi"
+        ]
+      },
+      {
+        "gold": "Əvəzlik",
+        "pred": "Isim",
+        "count": 41,
+        "examples": [
+          "ayrı fikrə düşüb [özünüzü] qırdırmayın .",
+          ", gərək onu [bizə] nağıl eləyəsən ,",
+          "keçdi , gördüm [budu] oğlan bir maral",
+          "[Biz] , sakitcə oturub",
+          "Axı burada [biz] tək deyilik ."
+        ]
+      }
+    ]
+  },
+  "Hybrid": {
+    "per_tag": {
+      "Isim": {
+        "precision": 0.9131228802504565,
+        "recall": 0.9455626097528029,
+        "f1": 0.9290596589023823,
+        "support": 7403
+      },
+      "Fel": {
+        "precision": 0.9297071129707113,
+        "recall": 0.9409937888198758,
+        "f1": 0.9353164024133577,
+        "support": 3542
+      },
+      "Durğu_işarəsi": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3266
+      },
+      "Say": {
+        "precision": 0.954983922829582,
+        "recall": 0.9152542372881356,
+        "f1": 0.9346970889063729,
+        "support": 649
+      },
+      "Əvəzlik": {
+        "precision": 0.9242165242165242,
+        "recall": 0.9485380116959065,
+        "f1": 0.9362193362193362,
+        "support": 1710
+      },
+      "Zərf": {
+        "precision": 0.7972116603295311,
+        "recall": 0.7020089285714286,
+        "f1": 0.7465875370919881,
+        "support": 896
+      },
+      "Hissəcik": {
+        "precision": 1.0,
+        "recall": 0.9926470588235294,
+        "f1": 0.996309963099631,
+        "support": 136
+      },
+      "Qoşma": {
+        "precision": 0.8266666666666667,
+        "recall": 0.8131147540983606,
+        "f1": 0.8198347107438017,
+        "support": 305
+      },
+      "Bağlayıcı": {
+        "precision": 0.8642857142857143,
+        "recall": 0.8974042027194067,
+        "f1": 0.8805336567616738,
+        "support": 809
+      },
+      "Nida": {
+        "precision": 0.9642857142857143,
+        "recall": 0.7714285714285715,
+        "f1": 0.8571428571428572,
+        "support": 35
+      },
+      "Sifət": {
+        "precision": 0.8080149114631874,
+        "recall": 0.7112387202625102,
+        "f1": 0.756544502617801,
+        "support": 1219
+      },
+      "Ədat": {
+        "precision": 0.7245508982035929,
+        "recall": 0.5789473684210527,
+        "f1": 0.6436170212765958,
+        "support": 418
+      },
+      "Modal": {
+        "precision": 0.8,
+        "recall": 0.72,
+        "f1": 0.7578947368421052,
+        "support": 50
+      }
+    },
+    "top_confusions": [
+      {
+        "gold": "Sifət",
+        "pred": "Isim",
+        "count": 254,
+        "examples": [
+          "Həramibaşı da [yuxarı] başda bir taxt",
+          "- işrəti mənə [haram] elədin ? Qız",
+          "Kürd yenə getmişdi [nişanlısının] yanına söhbətə ,",
+          "Hüseyn Kürd çox [qaşqabaqlıdı] , bildi ki",
+          "çox qocalmışam , [xəcalətliyəm] , bağışla ."
+        ]
+      },
+      {
+        "gold": "Fel",
+        "pred": "Isim",
+        "count": 162,
+        "examples": [
+          "- aləmindi , [buyurun] yerinə yetirim .",
+          ", arzundu , [buyura] bilərsən .",
+          ", mən düşmənimi [öldürüncə] kənarda durub məni",
+          "zaddan yeyək , [dincələk] , ondan sonra",
+          ", ondan sonra [düşək] yola ."
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Fel",
+        "count": 155,
+        "examples": [
+          "geydim , qalxanımı [qoluma] keçirdim , çıxdım",
+          ", gərək bununla [gedəm] , görəm bu",
+          "su içməmiş çıxıb [getdi] .",
+          "öz xalqını ümumi [toplanışa] dəvət etdi və",
+          "Avropanın şərq [sərhədi] isə Rus imperiyasının"
+        ]
+      },
+      {
+        "gold": "Zərf",
+        "pred": "Isim",
+        "count": 137,
+        "examples": [
+          "elədin ? Qız [yalvara] - yalvara dedi",
+          "Ona görə [yumşaqlıqla] qalxıb Hüseyn Kürdün",
+          ", heç kim [indiyə] qədər ondan xəbər",
+          "arvad da atımı [hazır] eləyib , yəhərli",
+          "Mən [təzədən] üz torpağa qoyub"
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Sifət",
+        "count": 109,
+        "examples": [
+          "öpüb dedi : [Sevgilim] , düzün de",
+          "verib gördü kəmənd [möhkəm] bənd olub .",
+          "Amma qalaçanın [ortasında] bir günbəz var",
+          "mən Hələb padşahının [qızıyam] , adıma da",
+          "[Çapar] Nqi - mbabanı"
+        ]
+      },
+      {
+        "gold": "Ədat",
+        "pred": "Bağlayıcı",
+        "count": 97,
+        "examples": [
+          "darıxma , ürəyini [də] sıxma , Allah",
+          "tədbir , nə [də] ağıl var .",
+          "bir nərə səsi [də] gəldi .",
+          "Mən [də] sənin dalınca gəlirəm",
+          "Nqi - mbabanı [da] yığıncaqa dəvət etdilər"
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Zərf",
+        "count": 65,
+        "examples": [
+          "Çəkilib pəncərənin [qabağında] bir küncdə durdular",
+          ", qibleyi - [aləmindi] , buyurun yerinə",
+          "aləmindi , buyurun [yerinə] yetirim .",
+          "əlindən tutub öz [yanında] əyləşdirdi .",
+          "göz üstə , [yerinə] yetirərəm ."
+        ]
+      },
+      {
+        "gold": "Zərf",
+        "pred": "Sifət",
+        "count": 60,
+        "examples": [
+          "yatmışdım , gecəyarısına [yaxın] birdən darvaza bərk",
+          "- İşin qulpundan [möhkəm] yapış .",
+          "qabağında nə fərəqət [durmalı] idim və nə",
+          "onun ipini kola [sıx] bağla .",
+          "sektorlarda tətbiq edilən [məhdudlaşdırıcı] qərarların məsuliyyətini daha"
+        ]
+      },
+      {
+        "gold": "Bağlayıcı",
+        "pred": "Ədat",
+        "count": 45,
+        "examples": [
+          "Ona [görə] də səni öldürmədim",
+          "[Məbada] mənim dalımca gələsən",
+          "Gerçəkdən [də] məktəbi tərk etmək",
+          "Qan davaları [da] bir evdən uzaqlaşıb",
+          "Bu səbəbdən [də] tələbə Əli xan"
+        ]
+      },
+      {
+        "gold": "Sifət",
+        "pred": "Zərf",
+        "count": 44,
+        "examples": [
+          "Hamısı mənim qabağıma [lüt] çıxdılar , mən",
+          "ikinci nərə ondan [qüvvəli] gəldi .",
+          "nəyim yoxdur ! [Az] sonra şir Engbeme",
+          "Sonra öskürüb , [qürurla] dedi : -",
+          ", tonqalın ortasında [yavaş] - yavaş yanmağa"
+        ]
+      },
+      {
+        "gold": "Əvəzlik",
+        "pred": "Isim",
+        "count": 40,
+        "examples": [
+          "ayrı fikrə düşüb [özünüzü] qırdırmayın .",
+          ", gərək onu [bizə] nağıl eləyəsən ,",
+          "keçdi , gördüm [budu] oğlan bir maral",
+          "sizinlə ümumi heç [nəyim] yoxdur ! Az",
+          "[Biz] , sakitcə oturub"
+        ]
+      },
+      {
+        "gold": "Isim",
+        "pred": "Əvəzlik",
+        "count": 38,
+        "examples": [
+          "özüm bu işləri [gözümlə] görmüşdüm , amma",
+          "Cənab professor , [biz] Asiyada qalmaq istəyirik",
+          "bu anda mən [sənə] müsəlmanlığın vəzifələrini bir",
+          "İstəyirəm ki , [bizim] imtahanlar başlayanda partamın",
+          "şərqidə söylənilən sözlərin [mənası] nədən ibarətdir ."
+        ]
+      }
+    ]
+  }
+}
