@@ -4,6 +4,8 @@ Part-of-speech tagging for **Azerbaijani**, an agglutinative, low-resource Turki
 The repository contains a POS-annotated corpus, HMM, CRF and hybrid taggers, experiments with learning
 from unlabelled text, and the scripts that produce every number in the accompanying paper.
 
+**Paper:** [Unknown Words Decide: Classical and Hybrid Part-of-Speech Tagging for Low-Resource Azerbaijani](paper/Danziyev_2026_Azerbaijani_POS_Tagging.pdf) (PDF)
+
 ## Main results
 
 5-fold cross-validation over 1,510 sentences (20,438 tokens, 13 tags); mean ± sd, %.
@@ -52,6 +54,7 @@ This writes JSON files and a summary table to `results/`. Single parts can be ru
 | `run.py` | all experiments |
 | `tag.py` | command-line tagger |
 | `data/` | corpus, format and tagset description, data license |
+| `paper/` | the paper (PDF) |
 
 ## Earlier version
 
